@@ -47,7 +47,7 @@
     "@iconify-json/lucide": "^1.2.161",
     "@iconify-json/simple-icons": "^1.2.104",
     "@nuxt/content": "^3.17.0",
-    "@nuxt/fonts": "^1.2.1",
+    "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.3",
     "@nuxt/image": "^2.2.1",
     "@nuxtjs/color-mode": "^4.1.0",
@@ -68,7 +68,7 @@
     "tailwind-merge": "^3.7.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.169.1"
   },
   "devEngines": {
     "runtime": {
