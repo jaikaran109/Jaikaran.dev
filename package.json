@@ -51,7 +51,7 @@
     "@nuxt/icon": "^2.6.3",
     "@nuxt/image": "^2.2.1",
     "@nuxtjs/color-mode": "^4.1.0",
-    "@nuxtjs/plausible": "^4.1.0",
+    "@nuxtjs/plausible": "^5.0.0",
     "@nuxtjs/sitemap": "^8.6.1",
     "@nuxtjs/tailwindcss": "7.0.0-beta.1",
     "@openpanel/nuxt": "^0.4.4",
