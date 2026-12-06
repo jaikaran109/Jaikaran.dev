@@ -44,11 +44,11 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@iconify-json/lucide": "^1.2.161",
-    "@iconify-json/simple-icons": "^1.2.104",
+    "@iconify-json/lucide": "^1.2.163",
+    "@iconify-json/simple-icons": "^1.2.105",
     "@nuxt/content": "^3.17.0",
     "@nuxt/fonts": "^1.2.2",
-    "@nuxt/icon": "^2.6.3",
+    "@nuxt/icon": "^2.6.4",
     "@nuxt/image": "^2.2.1",
     "@nuxtjs/color-mode": "^4.1.0",
     "@nuxtjs/plausible": "^5.0.0",
@@ -63,12 +63,12 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
     "motion-v": "2.13.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "tailwind-merge": "^3.7.1",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.170.0"
   },
   "devEngines": {
     "runtime": {
