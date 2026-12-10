@@ -10,7 +10,7 @@ function htmlToPlaintext(html: string): string {
   const main = s.match(/<main[\s\S]*?<\/main>/i);
   if (main) s = main[0];
   return s
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script\b[^>]*>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
     .replace(/<svg[\s\S]*?<\/svg>/gi, ' ')
     .replace(/<[^>]+>/g, ' ')
