@@ -44,8 +44,8 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
-    "@iconify-json/lucide": "^1.2.164",
-    "@iconify-json/simple-icons": "^1.2.105",
+    "@iconify-json/lucide": "^1.2.165",
+    "@iconify-json/simple-icons": "^1.2.106",
     "@nuxt/content": "^3.17.0",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.5",
@@ -61,14 +61,14 @@
     "@vueuse/nuxt": "^15.1.0",
     "clsx": "^2.1.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "motion-v": "2.13.0",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.171.1"
   },
   "devEngines": {
     "runtime": {
