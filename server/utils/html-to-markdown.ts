@@ -12,7 +12,7 @@ export function htmlToMarkdown(html: string): string {
   if (main) s = main[0];
 
   s = s
-    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<script[\s\S]*?<\/script\b[^>]*>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
     .replace(/<svg[\s\S]*?<\/svg>/gi, ' ')
     .replace(/<nav[\s\S]*?<\/nav>/gi, ' ')
