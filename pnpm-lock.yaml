@@ -180,8 +180,8 @@ importers:
         specifier: ^3.0.1
         version: 3.0.1(@geoql/maplibre-gl-starfield@0.1.4(maplibre-gl@6.21.0(react@19.2.8))(three@0.185.1))(react@19.2.8)(three@0.185.1)(vue@3.5.45(typescript@7.0.2))
       '@openpanel/sdk':
-        specifier: ^1.3.4
-        version: 1.3.4
+        specifier: ^1.4.0
+        version: 1.4.0
       better-sqlite3:
         specifier: ^13.2.0
         version: 13.2.0
@@ -1494,6 +1494,9 @@ packages:
 
   '@openpanel/sdk@1.3.4':
     resolution: {integrity: sha512-Qy/hW4Xgkf+xzIqGzaGV9Sy6lBiXseJ2I5aNV2BGGDgF48iWM21nv+xuIRuOLIHlaaMZSv2jAZv0deiW0vnR4g==}
+
+  '@openpanel/sdk@1.4.0':
+    resolution: {integrity: sha512-rVMz59gPhnPjBFY+l3AS5PmmqScK4WVF72z/ph83i83d0icrDbPCOV0a7P10y/fJG28yeOFcirVZJ3Sw5Nc0Mg==}
 
   '@openpanel/web@1.4.4':
     resolution: {integrity: sha512-wMjOaOpv8tggmYBF7HpkzxFPo3Aqr+vda0ZKBIoyW8kY9rN0o0SygkWR9XX46XETdA8aX8nR/TwE6CEyvPsJ3g==}
@@ -8499,6 +8502,8 @@ snapshots:
       nuxt: 4.7.0(388208a3081bb25e98f03e0e8663711c)
 
   '@openpanel/sdk@1.3.4': {}
+
+  '@openpanel/sdk@1.4.0': {}
 
   '@openpanel/web@1.4.4':
     dependencies:
