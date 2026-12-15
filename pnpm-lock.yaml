@@ -175,10 +175,10 @@ importers:
         version: 0.5.0(react@19.2.8)
       '@geoql/maplibre-gl-starfield':
         specifier: ^0.1.4
-        version: 0.1.4(maplibre-gl@6.21.0(react@19.2.8))(three@0.185.1)
+        version: 0.1.4(maplibre-gl@6.22.0(react@19.2.8))(three@0.185.1)
       '@geoql/v-maplibre':
         specifier: ^3.0.1
-        version: 3.0.1(@geoql/maplibre-gl-starfield@0.1.4(maplibre-gl@6.21.0(react@19.2.8))(three@0.185.1))(react@19.2.8)(three@0.185.1)(vue@3.5.45(typescript@7.0.2))
+        version: 3.0.1(@geoql/maplibre-gl-starfield@0.1.4(maplibre-gl@6.22.0(react@19.2.8))(three@0.185.1))(react@19.2.8)(three@0.185.1)(vue@3.5.45(typescript@7.0.2))
       '@openpanel/sdk':
         specifier: ^1.4.0
         version: 1.4.0
@@ -186,8 +186,8 @@ importers:
         specifier: ^13.2.0
         version: 13.2.0
       maplibre-gl:
-        specifier: ^6.21.0
-        version: 6.21.0(react@19.2.8)
+        specifier: ^6.22.0
+        version: 6.22.0(react@19.2.8)
       nuxt:
         specifier: ^4.7.0
         version: 4.7.0(388208a3081bb25e98f03e0e8663711c)
@@ -4737,8 +4737,8 @@ packages:
   magicast@0.5.5:
     resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
 
-  maplibre-gl@6.21.0:
-    resolution: {integrity: sha512-mjMFzw99R1kvuWo3xj6XKcFFbVpwTPhO7g2TeyJyT5DdM1E6zKIC/uWG17WpXO6dnRFZ/3un9k44+KtDNjD2Hw==}
+  maplibre-gl@6.22.0:
+    resolution: {integrity: sha512-lJvy2ribYNUFdCkhbQd2O4vxIFXMidCwvmGb9t8YVoghX9OEjjr4aerE55heC0QbjkQ7Ajby2U7zjBj4jcxCNg==}
     engines: {node: '>=16.14.0', npm: '>=8.1.0'}
 
   markdown-table@3.0.4:
@@ -5319,10 +5319,6 @@ packages:
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
 
-  pbf@5.1.2:
-    resolution: {integrity: sha512-mnvGdvOrIvJOBGUEdGkrVXjN8E/VkIJCkf2eS1DH2yv82ORUlLttmDt0rWY38yYZmVwciZwBUvHM20qxBZf40w==}
-    hasBin: true
-
   pbf@5.2.1:
     resolution: {integrity: sha512-5s6y6g3akGMF98eemb+3QZAWTCUHyox40TJOwcY4M1w40RvoXrfbRUVmY02RlRiEPyE6KVaM0xxfF4+4vjSJTQ==}
     hasBin: true
@@ -5536,9 +5532,6 @@ packages:
   resolve-from@5.0.0:
     resolution: {integrity: sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw==}
     engines: {node: '>=8'}
-
-  resolve-protobuf-schema@2.1.0:
-    resolution: {integrity: sha512-kI5ffTiZWmJaS/huM8wZfEMer1eRd7oJQhDuxeCLe3t7N7mX3z94CN0xPxBQxFYQTSNz9T0i+v6inKqSdK8xrQ==}
 
   resolve@1.22.12:
     resolution: {integrity: sha512-TyeJ1zif53BPfHootBGwPRYT1RUt6oGWsaQr8UyZW/eAm9bKoijtvruSDEmZHm92CwS9nj7/fWttqPCgzep8CA==}
@@ -7229,18 +7222,18 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@geoql/maplibre-gl-starfield@0.1.4(maplibre-gl@6.21.0(react@19.2.8))(three@0.185.1)':
+  '@geoql/maplibre-gl-starfield@0.1.4(maplibre-gl@6.22.0(react@19.2.8))(three@0.185.1)':
     dependencies:
-      maplibre-gl: 6.21.0(react@19.2.8)
+      maplibre-gl: 6.22.0(react@19.2.8)
       three: 0.185.1
 
-  '@geoql/v-maplibre@3.0.1(@geoql/maplibre-gl-starfield@0.1.4(maplibre-gl@6.21.0(react@19.2.8))(three@0.185.1))(react@19.2.8)(three@0.185.1)(vue@3.5.45(typescript@7.0.2))':
+  '@geoql/v-maplibre@3.0.1(@geoql/maplibre-gl-starfield@0.1.4(maplibre-gl@6.22.0(react@19.2.8))(three@0.185.1))(react@19.2.8)(three@0.185.1)(vue@3.5.45(typescript@7.0.2))':
     dependencies:
-      maplibre-gl: 6.21.0(react@19.2.8)
+      maplibre-gl: 6.22.0(react@19.2.8)
       pmtiles: 4.5.0
       vue: 3.5.45(typescript@7.0.2)
     optionalDependencies:
-      '@geoql/maplibre-gl-starfield': 0.1.4(maplibre-gl@6.21.0(react@19.2.8))(three@0.185.1)
+      '@geoql/maplibre-gl-starfield': 0.1.4(maplibre-gl@6.22.0(react@19.2.8))(three@0.185.1)
       three: 0.185.1
     transitivePeerDependencies:
       - '@types/react'
@@ -7454,7 +7447,7 @@ snapshots:
     dependencies:
       '@mapbox/point-geometry': 1.1.0
       '@types/geojson': 7946.0.16
-      pbf: 5.1.2
+      pbf: 5.2.1
 
   '@maplibre/geojson-vt@7.0.1':
     dependencies:
@@ -7477,7 +7470,7 @@ snapshots:
     dependencies:
       '@mapbox/point-geometry': 1.1.0
       '@types/geojson': 7946.0.16
-      pbf: 5.1.2
+      pbf: 5.2.1
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)':
     dependencies:
@@ -11317,7 +11310,7 @@ snapshots:
       '@babel/types': 7.29.11
       source-map-js: 1.2.4
 
-  maplibre-gl@6.21.0(react@19.2.8):
+  maplibre-gl@6.22.0(react@19.2.8):
     dependencies:
       '@mapbox/point-geometry': 1.1.0
       '@mapbox/tiny-sdf': 2.3.0
@@ -12456,10 +12449,6 @@ snapshots:
 
   pathe@2.0.3: {}
 
-  pbf@5.1.2:
-    dependencies:
-      resolve-protobuf-schema: 2.1.0
-
   pbf@5.2.1:
     dependencies:
       protocol-buffers-schema: 3.6.1
@@ -12741,10 +12730,6 @@ snapshots:
   resolve-from@4.0.0: {}
 
   resolve-from@5.0.0: {}
-
-  resolve-protobuf-schema@2.1.0:
-    dependencies:
-      protocol-buffers-schema: 3.6.1
 
   resolve@1.22.12:
     dependencies:
