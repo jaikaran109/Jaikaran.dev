@@ -171,8 +171,8 @@ importers:
   .:
     dependencies:
       '@cf-wasm/og':
-        specifier: ^0.6.0
-        version: 0.6.0(react@19.2.8)
+        specifier: ^0.8.1
+        version: 0.8.1(react@19.2.8)
       '@geoql/maplibre-gl-starfield':
         specifier: ^0.1.4
         version: 0.1.4(maplibre-gl@6.22.0(react@19.2.8))(three@0.185.1)
@@ -441,17 +441,21 @@ packages:
     resolution: {integrity: sha512-CuNiSqg7+e1cO/GjffyMOm5Tt2jUF9CWHHnvQ/UkqvtkGfHdgwEC0wpmq7fkN3gxwpRnrAN0WzO3vREKmNolMQ==}
     engines: {node: '>=18'}
 
-  '@cf-wasm/internals@0.2.1':
-    resolution: {integrity: sha512-7B/kSUSuL5P4gC0cGrgJFeIvk67BSZdsDliq7SiSOeKRdp24QpFa0KbOYtyzQp5Wk5wlcN8jGrovFimR/a4lNw==}
+  '@cf-wasm/og@0.8.1':
+    resolution: {integrity: sha512-/gT3o19cwFk8lH946/kCdGfo04kwGkcFxJQ38c64cuurNRHE3OwgwW4x4Uk36MGE18KTa/XRNSGLvC/xeQmkzA==}
+    peerDependencies:
+      react: '>=16.0'
+    peerDependenciesMeta:
+      react:
+        optional: true
 
-  '@cf-wasm/og@0.6.0':
-    resolution: {integrity: sha512-YoVM+LGI/altXn3Pqdw2y5sAvoy2E77YiDmyhPa+52LbMnxEpYNQ73m5BY3cMGqqkPDT7I6ufF+Cd16iEe1dUQ==}
-
-  '@cf-wasm/resvg@0.5.0':
-    resolution: {integrity: sha512-v4acccY7LhByTnGcmI8gZy+osBWZYua130P165osPeV+ndrf6IBnIIlVPxJuvlFEIEE48F1W4lheV3tlVFgBjw==}
-
-  '@cf-wasm/satori@0.5.0':
-    resolution: {integrity: sha512-T/y0kxboC2uwc5uxr4YAB+RbomyfqZRV4TymdSoOgqEG7I8HgDcoyyL+2F2sj1ehkd/B8o2A/t0LZlKMyXIg2Q==}
+  '@cf-wasm/satori@0.6.0':
+    resolution: {integrity: sha512-6lW9qq5mxgZ2XNc6CqZob9jFD9fC7QVucq0F6hdx+rG3szWGZyl70gd3p++lbafSI+6ztHGf/2BUKtGf11WJlQ==}
+    peerDependencies:
+      react: '>=16.0'
+    peerDependenciesMeta:
+      react:
+        optional: true
 
   '@clack/core@1.5.0':
     resolution: {integrity: sha512-zNikCcd8BbcEvzzG1sbXFrRHFk5kHPrpwZwksPvf9qyQO1Teb7JaXaOAxXZei9nZLDW0gaZawiuTCji88bTBhw==}
@@ -2033,10 +2037,6 @@ packages:
 
   '@poppinss/exception@1.2.3':
     resolution: {integrity: sha512-dCED+QRChTVatE9ibtoaxc+WkdzOSjYTKi/+uacHWIsfodVfpsueo3+DKpgU5Px8qXjgmXkSvhXvSCz3fnP9lw==}
-
-  '@resvg/resvg-wasm@2.6.2':
-    resolution: {integrity: sha512-FqALmHI8D4o6lk/LRWDnhw95z5eO+eAa6ORjVg09YRR7BkcM6oPHU9uyC0gtQG5vpFLvgpeU4+zEAz2H8APHNw==}
-    engines: {node: '>= 10'}
 
   '@rolldown/binding-android-arm-eabi@1.2.18':
     resolution: {integrity: sha512-ubTG+4KlidvioxjOFdsdEa2F6JVGZb8m2ByJUqQ7fYzUeT1cEn194POcsQ10PKH4p//q0YQn4SB3YpSuzcA1Yg==}
@@ -4173,9 +4173,6 @@ packages:
       ocache:
         optional: true
 
-  harfbuzzjs@0.10.0:
-    resolution: {integrity: sha512-SN8LVwCOzvTq3OPNd0+EAghgXugItz56wst567D1vs7LnnKGWprhi3EG58aVOBwhN8HEbQxL4I9NDWkcXUutRw==}
-
   has-property-descriptors@1.0.2:
     resolution: {integrity: sha512-55JNKuIW+vq4Ke1BjOTjM2YctQIvCT7GFzHwmfZPGo5wnrgkid0YQtnAleFSqumZm4az3n2BS+erby5ipJdgrg==}
 
@@ -5607,8 +5604,8 @@ packages:
   safe-buffer@5.2.1:
     resolution: {integrity: sha512-rp3So07KcdmmKbGvgaNxQSJr7bGVSVk5S9Eq1F+ppbRo70+YeaDxkw5Dd8NPN+GD6bjnYm2VuPuCXmpuYvmCXQ==}
 
-  satori@0.64.3:
-    resolution: {integrity: sha512-OLllvoVcDUU2YGZHS9aiwxaj2o6Ebu/ndDNeZ7JenjtybGfqx/WdpyA87YteID7Jh23DIosdvwwCdRq7PDGjww==}
+  satori@0.65.0:
+    resolution: {integrity: sha512-4rq0Pz8SioO1S1fuKIWhuwTbG0R9l1ea6/H9w5JhzojXaoZRwIgp6U24edPr9J6fGMB96mvjZvt3l91VYD2gig==}
     engines: {node: '>=16'}
 
   scule@1.3.0:
@@ -6601,9 +6598,6 @@ packages:
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
 
-  zod@4.4.3:
-    resolution: {integrity: sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==}
-
   zod@4.6.6:
     resolution: {integrity: sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==}
 
@@ -6833,33 +6827,18 @@ snapshots:
     dependencies:
       fontkitten: 1.0.3
 
-  '@cf-wasm/internals@0.2.1': {}
-
-  '@cf-wasm/og@0.6.0(react@19.2.8)':
+  '@cf-wasm/og@0.8.1(react@19.2.8)':
     dependencies:
-      '@cf-wasm/resvg': 0.5.0
-      '@cf-wasm/satori': 0.5.0
+      '@cf-wasm/satori': 0.6.0(react@19.2.8)
       '@hedgedoc/html-to-react': 2.1.1(react@19.2.8)
-    transitivePeerDependencies:
-      - react
+    optionalDependencies:
+      react: 19.2.8
 
-  '@cf-wasm/resvg@0.5.0':
+  '@cf-wasm/satori@0.6.0(react@19.2.8)':
     dependencies:
-      '@resvg/resvg-wasm': 2.6.2
-
-  '@cf-wasm/satori@0.5.0':
-    dependencies:
-      '@cf-wasm/internals': 0.2.1
-      '@shuding/opentype.js': 1.4.0-beta.0
-      css-background-parser: 0.1.0
-      css-gradient-parser: 0.0.17
-      css-to-react-native: 3.2.0
-      escape-html: 1.0.3
-      fflate: 0.7.5
-      linebreak: 1.1.0
-      parse-css-color: 0.2.1
-      postcss-value-parser: 4.2.0
-      satori: 0.64.3
+      satori: 0.65.0
+    optionalDependencies:
+      react: 19.2.8
 
   '@clack/core@1.5.0':
     dependencies:
@@ -7065,10 +7044,10 @@ snapshots:
 
   '@devframes/json-render@0.7.14(@devframes/hub@0.7.14(devframe@0.7.14(cac@7.0.0)(srvx@1.0.8)(typescript@7.0.2)))(devframe@0.7.14(cac@7.0.0)(srvx@1.0.8)(typescript@7.0.2))':
     dependencies:
-      '@json-render/core': 0.19.0(zod@4.4.3)
+      '@json-render/core': 0.19.0(zod@4.6.6)
       devframe: 0.7.14(cac@7.0.0)(srvx@1.0.8)(typescript@7.0.2)
       nostics: 1.4.0
-      zod: 4.4.3
+      zod: 4.6.6
     optionalDependencies:
       '@devframes/hub': 0.7.14(devframe@0.7.14(cac@7.0.0)(srvx@1.0.8)(typescript@7.0.2))
     optional: true
@@ -7415,9 +7394,9 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@json-render/core@0.19.0(zod@4.4.3)':
+  '@json-render/core@0.19.0(zod@4.6.6)':
     dependencies:
-      zod: 4.4.3
+      zod: 4.6.6
     optional: true
 
   '@mapbox/jsonlint-lines-primitives@2.0.3': {}
@@ -8769,8 +8748,6 @@ snapshots:
       supports-color: 10.2.2
 
   '@poppinss/exception@1.2.3': {}
-
-  '@resvg/resvg-wasm@2.6.2': {}
 
   '@rolldown/binding-android-arm-eabi@1.2.18':
     optional: true
@@ -10663,8 +10640,6 @@ snapshots:
       srvx: 1.0.8
     optionalDependencies:
       crossws: 0.4.17(srvx@1.0.8)
-
-  harfbuzzjs@0.10.0: {}
 
   has-property-descriptors@1.0.2:
     dependencies:
@@ -12878,7 +12853,7 @@ snapshots:
 
   safe-buffer@5.2.1: {}
 
-  satori@0.64.3:
+  satori@0.65.0:
     dependencies:
       '@shuding/opentype.js': 1.4.0-beta.0
       css-background-parser: 0.1.0
@@ -12887,7 +12862,6 @@ snapshots:
       emoji-regex-xs: 2.0.1
       escape-html: 1.0.3
       fflate: 0.7.5
-      harfbuzzjs: 0.10.0
       linebreak: 1.1.0
       parse-css-color: 0.2.1
       postcss-value-parser: 4.2.0
@@ -13884,9 +13858,6 @@ snapshots:
       zod: 3.25.76
 
   zod@3.25.76: {}
-
-  zod@4.4.3:
-    optional: true
 
   zod@4.6.6: {}
 
